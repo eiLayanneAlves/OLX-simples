@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Mini OLX</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Mini OLX</h1>
+<button onclick="abrirFormulario()">Criar anúncio</button>
+</header>
+
+<main>
+
+<div id="formulario" class="hidden">
+<h2>Novo anúncio</h2>
+
+<input type="text" id="titulo" placeholder="Título">
+<input type="text" id="preco" placeholder="Preço">
+<input type="text" id="imagem" placeholder="URL da imagem">
+<textarea id="descricao" placeholder="Descrição"></textarea>
+
+<button onclick="salvarAnuncio()">Salvar</button>
+<button onclick="fecharFormulario()">Cancelar</button>
+
+</div>
+
+<div id="lista"></div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
